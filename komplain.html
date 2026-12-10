@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Komplain | Master Pulsa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <header class="header">
+
+        <div class="navbar">
+
+            <a href="index.html" class="logo">
+                MASTER <span>PULSA</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle">
+                ☰
+            </button>
+
+            <nav id="navMenu">
+                <a href="index.html">Beranda</a>
+                <a href="profil.html">Profil</a>
+                <a href="produk.html">Produk</a>
+                <a href="komplain.html" class="active">Komplain</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- JUDUL -->
+        <section class="page-banner">
+
+            <p class="eyebrow">LAYANAN PELANGGAN</p>
+
+            <h1>Pengaduan Keluhan</h1>
+
+            <p>
+                Sampaikan kendala produk Anda
+                kepada pihak Master Pulsa.
+            </p>
+
+        </section>
+
+        <!-- ALUR KOMPLAIN -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">PROSEDUR PENGADUAN</p>
+
+                <h2>Alur Penanganan Keluhan</h2>
+
+                <p>
+                    Berikut tahapan informasi penanganan
+                    keluhan pelanggan.
+                </p>
+
+            </div>
+
+            <div class="complaint-steps">
+
+                <div class="complaint-step">
+                    <span>01</span>
+                    <div>
+                        <h3>Mengalami Masalah</h3>
+                        <p>
+                            Pelanggan mengalami masalah
+                            pada produk elektronik.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="complaint-step">
+                    <span>02</span>
+                    <div>
+                        <h3>Menyampaikan Keluhan</h3>
+                        <p>
+                            Pelanggan menyampaikan
+                            keluhan kepada Master Pulsa.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="complaint-step">
+                    <span>03</span>
+                    <div>
+                        <h3>Identifikasi Masalah</h3>
+                        <p>
+                            Pihak Master Pulsa mengidentifikasi
+                            permasalahan produk.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="complaint-step">
+                    <span>04</span>
+                    <div>
+                        <h3>Solusi Sementara</h3>
+                        <p>
+                            Pelanggan memperoleh informasi
+                            mengenai penanganan awal
+                            sesuai jenis produk.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="complaint-step">
+                    <span>05</span>
+                    <div>
+                        <h3>Evaluasi Kondisi Barang</h3>
+                        <p>
+                            Dilakukan pemeriksaan dan
+                            evaluasi terhadap kondisi barang.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="complaint-step">
+                    <span>06</span>
+                    <div>
+                        <h3>Penggantian Produk</h3>
+                        <p>
+                            Penggantian produk dilakukan
+                            apabila diperlukan sesuai
+                            ketentuan dan hasil pemeriksaan.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="notice">
+                <strong>Perhatian:</strong>
+                Solusi awal harus disesuaikan dengan
+                jenis produk dan arahan pihak Master Pulsa.
+                Keputusan penggantian barang mengikuti
+                ketentuan toko serta hasil pemeriksaan.
+            </div>
+
+        </section>
+
+        <!-- FORMULIR -->
+        <section class="section section-soft">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">FORMULIR PELANGGAN</p>
+
+                <h2>Sampaikan Keluhan Anda</h2>
+
+                <p>
+                    Isi data berikut dengan benar
+                    agar keluhan dapat disampaikan.
+                </p>
+
+            </div>
+
+            <form id="complaintForm">
+
+                <div class="form-group">
+
+                    <label for="nama">
+                        Nama Lengkap
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nama"
+                        placeholder="Masukkan nama lengkap"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="telepon">
+                        Nomor WhatsApp
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="telepon"
+                        placeholder="Masukkan nomor WhatsApp"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="produk">
+                        Nama Produk
+                    </label>
+
+                    <input
+                        type="text"
+                        id="produk"
+                        placeholder="Masukkan nama produk"
+                        required
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="keluhan">
+                        Deskripsi Keluhan
+                    </label>
+
+                    <textarea
+                        id="keluhan"
+                        rows="6"
+                        placeholder="Jelaskan permasalahan produk Anda..."
+                        required
+                    ></textarea>
+
+                </div>
+
+                <button type="submit" class="btn submit-btn">
+                    Kirim Keluhan melalui WhatsApp
+                </button>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <h2>MASTER <span>PULSA</span></h2>
+
+        <p>Retail Produk Elektronik</p>
+
+        <p>Langon, Jepara</p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 Master Pulsa. All Rights Reserved.
+        </small>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

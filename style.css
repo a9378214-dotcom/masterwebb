@@ -1,0 +1,872 @@
+/* =====================================
+   MASTER PULSA
+   MAIN STYLESHEET
+===================================== */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f9fc;
+    color: #243449;
+    line-height: 1.7;
+}
+
+/* WARNA UTAMA */
+
+:root {
+    --primary: #173b65;
+    --secondary: #2879b9;
+    --accent: #f2aa43;
+    --light: #eaf3fb;
+    --white: #ffffff;
+    --text: #243449;
+    --muted: #718096;
+}
+
+/* =====================================
+   NAVIGASI
+===================================== */
+
+.header {
+    width: 100%;
+    background: var(--white);
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: var(--primary);
+    font-size: 24px;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--secondary);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--secondary);
+}
+
+nav a.active {
+    border-bottom: 2px solid var(--accent);
+    padding-bottom: 5px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    color: var(--primary);
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* =====================================
+   BERANDA / HERO
+===================================== */
+
+.hero {
+    max-width: 100%;
+    min-height: 520px;
+
+    background: linear-gradient(
+        120deg,
+        #173b65,
+        #2879b9
+    );
+
+    padding: 80px 10%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 50px;
+    color: white;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 58px;
+    line-height: 1.15;
+    margin: 15px 0;
+    font-weight: 800;
+}
+
+.hero h1 span {
+    color: var(--accent);
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    color: #e2eaf3;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* ILUSTRASI LOGO */
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.hero-circle {
+    width: 300px;
+    height: 300px;
+    background: white;
+    color: var(--primary);
+    border-radius: 50%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 10px solid rgba(255,255,255,0.2);
+
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+.hero-symbol {
+    width: 100px;
+    height: 100px;
+
+    background: var(--primary);
+    color: var(--accent);
+
+    border-radius: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 38px;
+    font-weight: 800;
+
+    margin-bottom: 15px;
+}
+
+.hero-circle h2 {
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.hero-circle p {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+/* =====================================
+   TOMBOL
+===================================== */
+
+.btn {
+    display: inline-block;
+
+    background: var(--accent);
+    color: var(--primary);
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+
+    padding: 13px 25px;
+    border: 2px solid var(--accent);
+    border-radius: 6px;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #e89a2d;
+    border-color: #e89a2d;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border-color: white;
+    color: white;
+}
+
+.btn-outline:hover {
+    background: white;
+    color: var(--primary);
+}
+
+.btn-light {
+    background: white;
+    border-color: white;
+}
+
+/* =====================================
+   SECTION UMUM
+===================================== */
+
+.section {
+    max-width: 1200px;
+    margin: auto;
+    padding: 75px 30px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    color: var(--primary);
+    font-size: 32px;
+    margin: 10px 0;
+}
+
+.section-heading > p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =====================================
+   KARTU INFORMASI BERANDA
+===================================== */
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: white;
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-icon {
+    width: 50px;
+    height: 50px;
+
+    background: var(--light);
+    color: var(--secondary);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+}
+
+.feature-card h3 {
+    color: var(--primary);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.feature-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.feature-card a {
+    color: var(--secondary);
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* =====================================
+   BANNER KOMPLAIN
+===================================== */
+
+.contact-banner {
+    background: var(--primary);
+    color: white;
+
+    margin: 0 8% 75px;
+    padding: 50px 25px;
+
+    border-radius: 12px;
+    text-align: center;
+}
+
+.contact-banner h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.contact-banner p {
+    color: #dbe7f3;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   HEADER HALAMAN
+===================================== */
+
+.page-banner {
+    background: var(--light);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    color: var(--primary);
+    font-size: 38px;
+    margin: 10px 0;
+}
+
+.page-banner p:last-child {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =====================================
+   HALAMAN PROFIL
+===================================== */
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.profile-text h2 {
+    color: var(--primary);
+    font-size: 30px;
+    margin: 10px 0 20px;
+}
+
+.profile-text p:not(.eyebrow) {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 18px;
+    text-align: justify;
+}
+
+.profile-box {
+    background: white;
+    padding: 30px;
+
+    border-radius: 10px;
+    border-top: 5px solid var(--secondary);
+
+    box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.profile-box h3 {
+    color: var(--primary);
+    margin-bottom: 20px;
+}
+
+.profile-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #edf0f4;
+
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.profile-item span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+.profile-item strong {
+    font-size: 14px;
+    color: var(--primary);
+}
+
+.section-soft {
+    max-width: 100%;
+    background: #edf4fa;
+}
+
+.center {
+    text-align: center;
+}
+
+/* =====================================
+   HALAMAN PRODUK
+===================================== */
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    position: relative;
+
+    background: white;
+    padding: 35px 25px;
+
+    text-align: center;
+    border-radius: 10px;
+
+    border: 1px solid #edf0f4;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--secondary);
+}
+
+.product-number {
+    position: absolute;
+    top: 15px;
+    right: 18px;
+
+    color: #d5e2ee;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.product-symbol {
+    font-size: 45px;
+    color: var(--secondary);
+    margin: 10px 0 20px;
+}
+
+.product-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.product-note {
+    background: var(--light);
+    padding: 30px;
+    border-radius: 10px;
+    margin-top: 45px;
+    text-align: center;
+}
+
+.product-note h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+.product-note p {
+    color: var(--muted);
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   HALAMAN KOMPLAIN
+===================================== */
+
+.complaint-steps {
+    max-width: 850px;
+    margin: auto;
+}
+
+.complaint-step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+
+    background: white;
+    padding: 23px;
+
+    margin-bottom: 18px;
+
+    border-radius: 9px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+}
+
+.complaint-step span {
+    min-width: 48px;
+    height: 48px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: var(--light);
+    color: var(--secondary);
+
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.complaint-step h3 {
+    color: var(--primary);
+    margin-bottom: 5px;
+}
+
+.complaint-step p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.notice {
+    max-width: 850px;
+    margin: 30px auto 0;
+
+    padding: 20px;
+
+    background: #fff5e7;
+    color: #79521d;
+
+    border-left: 4px solid var(--accent);
+    border-radius: 5px;
+
+    font-size: 13px;
+}
+
+/* =====================================
+   FORMULIR KOMPLAIN
+===================================== */
+
+#complaintForm {
+    max-width: 700px;
+    margin: auto;
+
+    background: white;
+    padding: 35px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 5px 25px rgba(0,0,0,0.06);
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--primary);
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #d9e1e9;
+    border-radius: 6px;
+
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 3px rgba(40,121,185,0.1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+}
+
+/* =====================================
+   FOOTER
+===================================== */
+
+.footer {
+    background: var(--primary);
+    color: white;
+
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.footer h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.footer h2 span {
+    color: var(--accent);
+}
+
+.footer p {
+    font-size: 13px;
+    color: #dbe7f3;
+}
+
+.footer-line {
+    width: 60px;
+    height: 2px;
+
+    background: var(--accent);
+
+    margin: 20px auto;
+}
+
+.footer small {
+    color: #dbe7f3;
+    font-size: 12px;
+}
+
+/* =====================================
+   RESPONSIVE / MOBILE
+===================================== */
+
+@media screen and (max-width: 850px) {
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 18px;
+        padding: 20px 0;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 25px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-circle {
+        width: 250px;
+        height: 250px;
+    }
+
+    .feature-grid,
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 550px) {
+
+    .navbar {
+        padding: 16px 20px;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .hero h1 {
+        font-size: 35px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .hero-circle {
+        width: 220px;
+        height: 220px;
+    }
+
+    .hero-symbol {
+        width: 75px;
+        height: 75px;
+        font-size: 30px;
+    }
+
+    .hero-circle h2 {
+        font-size: 18px;
+    }
+
+    .feature-grid,
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-banner h1 {
+        font-size: 28px;
+    }
+
+    .section-heading h2 {
+        font-size: 25px;
+    }
+
+    .section {
+        padding: 55px 20px;
+    }
+
+    .complaint-step {
+        padding: 17px;
+    }
+
+    #complaintForm {
+        padding: 23px;
+    }
+
+    .contact-banner {
+        margin: 0 20px 50px;
+    }
+
+}
+.logo-img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    vertical-align: middle;
+}
+
+/* FOTO KATALOG PRODUK */
+.product-photo {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    display: block;
+}
+
+.product-card {
+    overflow: hidden;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+/* GAMBAR PRODUK */
+.product-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    margin: 15px 0 20px;
+}
+
+/* KARTU PRODUK */
+.product-card {
+    overflow: hidden;
+}
+
+.product-card h3 {
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    line-height: 1.7;
+}
